@@ -26,7 +26,7 @@ export function ActivityChanges({
   return (
     <div
       className={cn(
-        "mt-2 space-y-1.5 rounded-lg bg-secondary/50 px-3 py-2",
+        "mt-2 min-w-0 space-y-1.5 overflow-hidden rounded-lg bg-secondary/50 px-3 py-2",
         className,
       )}
     >
@@ -57,11 +57,16 @@ export function ActivityChanges({
       ) : null}
 
       {snapshot.length > 0 ? (
-        <dl className="grid gap-y-0.5">
+        <dl className="grid gap-y-1">
           {snapshot.map((item) => (
-            <div key={item.label} className="flex gap-1.5 text-[13px] leading-5">
-              <dt className="shrink-0 text-muted-foreground">{item.label}</dt>
-              <dd className="min-w-0 break-words font-medium text-foreground">
+            <div
+              key={item.label}
+              className="flex min-w-0 flex-col gap-0.5 text-[13px] leading-5"
+            >
+              <dt className="break-words text-muted-foreground">
+                {item.label}
+              </dt>
+              <dd className="break-words font-medium text-foreground">
                 {item.value}
               </dd>
             </div>

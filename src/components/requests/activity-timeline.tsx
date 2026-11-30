@@ -27,13 +27,13 @@ export function ActivityTimeline({ logs }: { logs: ActivityLog[] }) {
         const config = getActivityConfig(log.action);
         const Icon = config.icon;
         return (
-          <li key={log.id} className="relative">
+          <li key={log.id} className="relative min-w-0">
             <span
               className={`absolute -left-[34px] flex size-6 items-center justify-center rounded-full ring-4 ring-card ${config.tone}`}
             >
               <Icon className="size-3.5" />
             </span>
-            <p className="text-sm font-medium text-foreground">
+            <p className="break-words text-sm font-medium text-foreground">
               {log.description}
             </p>
             <p className="text-xs text-muted-foreground">

@@ -114,7 +114,7 @@ export default async function RequestDetailPage({
       </div>
 
       <div className="grid gap-5 lg:grid-cols-3">
-        <div className="space-y-5 lg:col-span-2">
+        <div className="min-w-0 space-y-5 lg:col-span-2">
           <RequestItems
             requestId={request.id}
             requestType={request.type}
@@ -178,7 +178,7 @@ export default async function RequestDetailPage({
           </Card>
         </div>
 
-        <Card className="h-fit">
+        <Card className="h-fit min-w-0 overflow-hidden">
           <CardHeader>
             <CardTitle>Riwayat Aktivitas</CardTitle>
           </CardHeader>
